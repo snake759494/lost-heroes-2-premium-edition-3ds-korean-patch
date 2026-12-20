@@ -36,7 +36,7 @@ TOK=re.compile(r'\{([0-9a-fg]+)(?:\*(\d+))?\}')
 
 def batch_comp(raws):
     import subprocess,shutil
-    T=os.path.abspath(B+'/tmp_lz');os.makedirs(T,exist_ok=True);L=[];keys=list(raws)
+    T=os.path.abspath(B+'/tmp_lz%d'%os.getpid());os.makedirs(T,exist_ok=True);L=[];keys=list(raws)
     for i,k in enumerate(keys):
         open(T+'/%d.raw'%i,'wb').write(raws[k]);L.append(T+'/%d.raw'%i+chr(9)+T+'/%d.cmp'%i)
     open(T+'/list.txt','w',encoding='utf-8').write(chr(10).join(L))

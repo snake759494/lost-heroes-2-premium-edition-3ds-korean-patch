@@ -6,8 +6,8 @@ class P{
   const string BASE_X="LostHeroes2PE_3DS_KO_base.xdelta", UPD_X="LostHeroes2PE_3DS_KO_update.xdelta";
   static readonly string[] BASE_MD5={"e73ca7ff1b0475fdab84fd7b4b95dd3a","f04d2f36f395ef807473c39a57061b26"};
   const string UPD_MD5="a0f01dad7f2178f7115c65f2324060e6";
-  const string KO3DS_SHA="fa159c4ea8832b6187ecf6473bb9eb019b5cc99b43e985fca750acbb6fd51e92";
-  const string KOUPD_SHA="ab9153dd144bcdcb68dffabdbf9bb4b31c510e1d7dc05634421981978b02530c";
+  const string KO3DS_SHA="91366cfbd40b67a56120879f74d45190dce8938b75e2abbc088d805e242be373";
+  const string KOUPD_SHA="e56827f59780a78db28dc590e69208851baeb2969547f67b827675c6e375db47";
   static string Hex(byte[] b)=>string.Concat(b.Select(x=>x.ToString("x2")));
   static string FileHash(HashAlgorithm h,string p){using var f=File.OpenRead(p);return Hex(h.ComputeHash(f));}
   static void Say(string s){Console.WriteLine(s);}

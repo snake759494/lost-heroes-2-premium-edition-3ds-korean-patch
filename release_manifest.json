@@ -1,41 +1,50 @@
 {
- "version": "v1.3",
- "asset": "LostHeroes2PE_3DS_KO_v1.3.xdelta",
- "asset_size": 92725220,
- "asset_sha256": "713b099e7e87aa0e6376924d8e02ac9544b0e98ef66d7adffaf945c6468ef508",
+ "version": "v1.3.1",
+ "asset": "LostHeroes2PE_3DS_KO_v1.3.1.xdelta",
+ "asset_size": 92477613,
+ "asset_sha256": "ff7be855a45119336507c26b3e6df499950bb77098f5db02abfbd35c568128e9",
  "source_3ds_size": 1073741824,
  "source_3ds_md5": [
   "e73ca7ff1b0475fdab84fd7b4b95dd3a",
   "f04d2f36f395ef807473c39a57061b26"
  ],
- "result_3ds_size": 874352640,
- "result_3ds_md5": "3bc4f51fb99718922f8b44d657d0bf4c",
- "result_3ds_sha256": "fa159c4ea8832b6187ecf6473bb9eb019b5cc99b43e985fca750acbb6fd51e92",
+ "result_3ds_size": 874356736,
+ "result_3ds_md5": "da159d59186f7bede428088e43a0de57",
+ "result_3ds_sha256": "91366cfbd40b67a56120879f74d45190dce8938b75e2abbc088d805e242be373",
  "update": {
-  "asset": "LostHeroes2PE_3DS_KO_Update_v1.1.0_v1.3.xdelta",
-  "asset_size": 4163671,
-  "asset_sha256": "7b4587fced22d57455f2ef5293318676c7dec6af4d2da835c06411fdef1fd58e",
+  "asset": "LostHeroes2PE_3DS_KO_Update_v1.1.0_v1.3.1.xdelta",
+  "asset_size": 4151304,
+  "asset_sha256": "108c36f43b3198beceacc6758d2b399eb2b13ed24e5b7536ce0abed34fdc8944",
   "source_cia_size": 3744704,
   "source_cia_md5": "a0f01dad7f2178f7115c65f2324060e6",
   "source_cia_sha256": "07089bdd2238d4bae5da4dcd425cc9845fbb5fed50aa5a34b43a60ec650eb51e",
   "result_cia_size": 5530560,
-  "result_cia_md5": "001902957889458beb2bcbfe4422fdf7",
-  "result_cia_sha256": "ab9153dd144bcdcb68dffabdbf9bb4b31c510e1d7dc05634421981978b02530c"
+  "result_cia_md5": "50d0eb910ba9334f24535ee3c9661319",
+  "result_cia_sha256": "e56827f59780a78db28dc590e69208851baeb2969547f67b827675c6e375db47"
  },
  "layeredfs_maker": {
   "asset": "LH2_LayeredFS_Maker.exe",
-  "asset_size": 10129586,
-  "asset_sha256": "ef999f033f72d18d7b407b8a32291256ea9b09d529aa0ef25238401618a48ded"
+  "asset_size": 10129074,
+  "asset_sha256": "64311705438b9bc3c3f3576c5085ea884510ba0b246453e8e1663f3ac7a6af6c"
  },
  "emu_patcher": {
-  "asset": "LostHeroes2PE_3DS_KO_v1.3_EmuPatcher.zip",
-  "asset_size": 81506196,
-  "asset_sha256": "73b525a5b63b69996ee1be2b1d53129d4a7ccedf44e76e40898cc50d11617c17",
-  "korean_cia_size": 874350976
+  "asset": "LostHeroes2PE_3DS_KO_v1.3.1_EmuPatcher.zip",
+  "asset_size": 81201684,
+  "asset_sha256": "a11de347d74876f2516ee89e92abedd9add65c96ff45c942a333d5d30a17b056",
+  "korean_cia_size": 874355072
  },
  "herosenki": {
   "size": 2097152,
   "sha256": "82d0397c6a9c41e190bb06cb59c6b07dea0a6b15130b19629ebf19cbca62c5f2",
   "note": "Lime3DS only (Azahar not supported)"
+ },
+ "dlc": {
+  "asset": "LostHeroes2PE_3DS_KO_DLC_v1.3.1.xdelta",
+  "asset_size": 71130475,
+  "asset_sha256": "9ca6647754225e788f6528d0d6f5a0c3651a9946f54b1f725ae1281540e293d0",
+  "source_cia_size": 72133184,
+  "source_cia_sha256": "c8e02311993314bbd042b6de67ff1e06b49387a3cc8b9fafc06917cf22cba372",
+  "result_cia_size": 72272448,
+  "result_cia_sha256": "d0dcd350b7b478e323ec37f6551002f27f8f929672829d9717efe539bcb789a2"
  }
 }

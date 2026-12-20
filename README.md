@@ -5,13 +5,14 @@
 ## 릴리즈 파일
 | 파일 | 용도 |
 | --- | --- |
-| `LostHeroes2PE_3DS_KO_v1.3.xdelta` | 본편 패치 — 복호화 덤프용(NoCrypto 표시가 켜진 판본·꺼진 판본 모두 적용됨) |
-| `LostHeroes2PE_3DS_KO_Update_v1.1.0_v1.3.xdelta` | 업데이트 v1.1.0 패치 — **복호화된** 업데이트 CIA용 |
+| `LostHeroes2PE_3DS_KO_v1.3.1.xdelta` | 본편 패치 — 복호화 덤프용(NoCrypto 표시가 켜진 판본·꺼진 판본 모두 적용됨) |
+| `LostHeroes2PE_3DS_KO_Update_v1.1.0_v1.3.1.xdelta` | 업데이트 v1.1.0 패치 — **복호화된** 업데이트 CIA용 |
+| `LostHeroes2PE_3DS_KO_DLC_v1.3.1.xdelta` | DLC 패치 — 원본 `CTR-P-BL2J_DLC_V150331_JPN-TLX.cia`용 |
 | `LH2_LayeredFS_Maker.exe` | 3DS 실기(Luma3DS)용 LayeredFS 폴더 생성기 |
-| `LostHeroes2PE_3DS_KO_v1.3_EmuPatcher.zip` | 에뮬레이터용 일괄 패처 — 원본 `.3ds`(+복호화 업데이트 `.cia`)로 한글 `.3ds`·설치용 한글 본편 CIA·한글 업데이트 CIA를 한 번에 생성 |
+| `LostHeroes2PE_3DS_KO_v1.3.1_EmuPatcher.zip` | 에뮬레이터용 일괄 패처 — 원본 `.3ds`(+복호화 업데이트 `.cia`)로 한글 `.3ds`·설치용 한글 본편 CIA·한글 업데이트 CIA를 한 번에 생성 |
 
 ## 에뮬레이터 — 일괄 패처 (권장)
-1. `LostHeroes2PE_3DS_KO_v1.3_EmuPatcher.zip`을 풀고, 같은 폴더에 원본 `.3ds`와 (있으면) **복호화된** v1.1.0 업데이트 `.cia`를 넣습니다(파일 이름 무관).
+1. `LostHeroes2PE_3DS_KO_v1.3.1_EmuPatcher.zip`을 풀고, 같은 폴더에 원본 `.3ds`와 (있으면) **복호화된** v1.1.0 업데이트 `.cia`를 넣습니다(파일 이름 무관).
 2. `LH2_EmuPatcher.exe` 실행 → `...(Korean).3ds`, 설치용 `...(Korean).cia`, `...Update v1.1.0 (Korean).cia` 생성(원본 MD5·결과 SHA-256 자동 검사).
 3. 에뮬레이터 「File > Install CIA」로 본편·업데이트 CIA를 설치하고 게임 목록의 설치판을 실행합니다.
    - 「히어로 전기」는 본편이 **설치되어 있어야** 동작하며, **Lime3DS에서만 동작합니다. Azahar에서는 실행되지 않습니다**(재실행 시 진입 정보를 넘기지 못해 타이틀로 돌아옴, 원본도 동일).
@@ -21,7 +22,7 @@
 1. 아래 해시와 일치하는 **원본 `.3ds`**(복호화된 카트리지 덤프, 1GB)를 준비합니다. CIA나 암호화된 덤프에는 적용할 수 없습니다.
    - PowerShell: `Get-FileHash -Algorithm MD5 -LiteralPath '.\Lost Heroes 2 (Premium Edition) (Japan).3ds'`
 2. xdeltaUI 등으로 원본에 본편 xdelta를 적용합니다. 결과 파일 이름은 `Lost Heroes 2 (Premium Edition) (Korean).3ds` 를 권장합니다.
-   - 명령줄: `xdelta3 -d -s "Lost Heroes 2 (Premium Edition) (Japan).3ds" LostHeroes2PE_3DS_KO_v1.3.xdelta "Lost Heroes 2 (Premium Edition) (Korean).3ds"`
+   - 명령줄: `xdelta3 -d -s "Lost Heroes 2 (Premium Edition) (Japan).3ds" LostHeroes2PE_3DS_KO_v1.3.1.xdelta "Lost Heroes 2 (Premium Edition) (Korean).3ds"`
 3. (업데이트 v1.1.0을 쓰는 경우) **복호화된** 업데이트 CIA에 업데이트 xdelta를 적용해 `Lost Heroes 2 Premium Edition Update v1.1.0 (Korean).cia` 를 만들고, 에뮬레이터의 「CIA 설치」로 설치합니다.
    - 업데이트를 설치하면 일본어 업데이트 파일이 한글보다 우선하므로, **일본어 업데이트를 이미 설치했다면 반드시 한글 업데이트로 다시 설치**하세요. 업데이트 없이 본편만 써도 됩니다.
    - 정식 티켓이 붙은 암호화 CIA(예: 파일명에 `piratelegit`)는 Azahar가 설치를 거부합니다. 복호화된 CIA가 필요합니다.
@@ -31,11 +32,14 @@
 실기에서는 **LayeredFS**로 적용합니다. 정품 카트리지·설치판 모두, 업데이트 설치 여부와 무관하게 동작합니다.
 1. 위 2~3단계로 한글 `.3ds`(필수)와 한글 업데이트 `.cia`(업데이트를 설치했다면)를 만듭니다.
 2. 원본 `...(Japan).3ds`, 한글 `...(Korean).3ds`, (선택) 한글 업데이트 `...(Korean).cia`, `LH2_LayeredFS_Maker.exe` 를 한 폴더에 두고 exe를 실행합니다. (Windows 64비트, .NET 설치 불필요)
-3. 만들어진 `luma` 폴더(약 97MB, `romfs` 폴더와 실행 코드 `code.bin`)를 SD 카드 루트에 복사합니다 → `SD:/luma/titles/0004000000146C00/`
+3. 만들어진 `luma` 폴더(약 95MB, `romfs` 폴더)를 SD 카드 루트에 복사합니다. **v1.3 이하로 만든 폴더가 있으면 먼저 지우세요** → `SD:/luma/titles/0004000000146C00/`
 4. Luma3DS 설정(L+Select를 누른 채 전원)에서 **「Enable game patching」** 을 켭니다.
-5. 실기에 업데이트 v1.1.0을 설치했다면 **반드시** 한글 업데이트 `.cia`도 함께 두고 생성기를 실행하세요. `code.bin`이 설치된 버전과 맞아야 합니다(업데이트를 설치하지 않았다면 한글 업데이트 없이 만드세요).
+5. 실기에 업데이트 v1.1.0을 설치했다면 **반드시** 한글 업데이트 `.cia`도 함께 두고 생성기를 실행하세요. 업데이트를 설치하지 않았다면 한글 업데이트 없이 만드세요.
+6. 실기에서는 「히어로 전기」의 아래 화면 메뉴(실행 코드에 든 문구)가 일본어로 나옵니다. 생성기는 실행 코드를 바꾸지 않습니다.
 
-> 실기 동작은 Azahar의 LayeredFS(모드 폴더)로 같은 폴더를 적용해 원본 일본어 ROM이 한글로 나오는 것까지 확인했고, 실제 3DS 본체에서는 확인하지 않았습니다.
+> v1.3 이하에서 뉴게임을 고르면 검은 화면으로 멈추던 문제(이슈 #1)의 원인으로 보이는 데이터 정렬 오류를 v1.3.1에서 고쳤습니다.
+>
+> 실기 동작은 Azahar·Lime3DS의 LayeredFS(모드 폴더)로 같은 폴더를 적용해 원본 일본어 ROM이 한글로 나오는 것까지 확인했고, 실제 3DS 본체에서는 확인하지 않았습니다.
 
 ## 해시
 | 항목 | 값 |
@@ -44,10 +48,10 @@
 | 원본 3DS MD5 | `e73ca7ff1b0475fdab84fd7b4b95dd3a` |
 | 원본 3DS SHA-256 | `28c6d18321477ded7712fcd3197dff292a5a052ecf868a90be2a133c9792e771` |
 | (NoCrypto 꺼진 판본) 원본 3DS MD5 | `f04d2f36f395ef807473c39a57061b26` |
-| 결과 3DS 크기 / SHA-256 | 874,352,640 바이트 / `fa159c4ea8832b6187ecf6473bb9eb019b5cc99b43e985fca750acbb6fd51e92` |
+| 결과 3DS 크기 / SHA-256 | 874,356,736 바이트 / `91366cfbd40b67a56120879f74d45190dce8938b75e2abbc088d805e242be373` |
 | 원본 업데이트 CIA(복호화, v1.1.0) 크기 / MD5 | 3,744,704 바이트 / `a0f01dad7f2178f7115c65f2324060e6` |
 | 원본 업데이트 CIA SHA-256 | `07089bdd2238d4bae5da4dcd425cc9845fbb5fed50aa5a34b43a60ec650eb51e` |
-| 결과 업데이트 CIA 크기 / SHA-256 | 5,530,560 바이트 / `ab9153dd144bcdcb68dffabdbf9bb4b31c510e1d7dc05634421981978b02530c` |
+| 결과 업데이트 CIA 크기 / SHA-256 | 5,530,560 바이트 / `e56827f59780a78db28dc590e69208851baeb2969547f67b827675c6e375db47` |
 
 릴리즈 첨부 파일의 SHA-256은 [release_manifest.json](release_manifest.json)에 있습니다.
 
